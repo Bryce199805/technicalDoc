@@ -9,7 +9,7 @@
 1. [zsh + Oh My Zsh](01-zsh-ohmyzsh.md)
 2. [eza](02-eza.md)、[bat](03-bat.md)、[zoxide](04-zoxide.md)
 3. [fzf](05-fzf.md)、[btop](06-btop.md)、[tldr](07-tldr.md)
-4. [Zellij](08-zellij.md)
+4. 终端复用：[Zellij](08-zellij.md) 或 [tmux 入门](10-tmux.md)；使用时可打开 [tmux 速查表](10-tmux-cheatsheet.md)
 5. [Neovim + LazyVim](09-neovim-lazyvim.md)
 
 目录还包含本地安装脚本和 LazyVim 练习材料。运行脚本前应先阅读内容，并在测试环境验证。

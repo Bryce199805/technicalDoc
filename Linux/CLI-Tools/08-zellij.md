@@ -172,6 +172,8 @@ mouse_mode true
 
 ## 与 tmux 对比
 
+tmux 的具体操作步骤见 [tmux 入门](10-tmux.md)，忘记快捷键时可查 [tmux 速查表](10-tmux-cheatsheet.md)。
+
 | 特性 | tmux | Zellij |
 |------|------|--------|
 | 配置 | 需要写配置文件 | 开箱即用 |

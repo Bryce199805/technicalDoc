@@ -101,6 +101,8 @@
 | [07 tldr](Linux/CLI-Tools/07-tldr.md) | 命令用法速查 |
 | [08 Zellij](Linux/CLI-Tools/08-zellij.md) | 终端复用工具 |
 | [09 Neovim + LazyVim](Linux/CLI-Tools/09-neovim-lazyvim.md) | 编辑器环境配置 |
+| [10 tmux](Linux/CLI-Tools/10-tmux.md) | 会话、窗口、分屏和 SSH 工作流 |
+| [tmux 速查表](Linux/CLI-Tools/10-tmux-cheatsheet.md) | 默认快捷键与常用命令 |
 | [LazyVim 安装器](Linux/CLI-Tools/lazyvim-installer/README.md) | 安装脚本说明 |
 | [LazyVim 练习指南](Linux/CLI-Tools/lazyvim-installer/LEARNING.md) | 新手操作练习 |
 
