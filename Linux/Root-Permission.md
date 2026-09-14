@@ -5,7 +5,7 @@
 ## 权限继承问题
 
 ```shell
-sudo <commend>  
+sudo <commend>
 # 输出 comment not found
 # sudo会刷新用户环境变量替换为root变量
 

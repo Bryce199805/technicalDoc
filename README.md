@@ -1,4 +1,4 @@
-![GitHub License](https://img.shields.io/github/license/Bryce199805/technicalDoc) ![Docs](https://img.shields.io/badge/docs-126-blue) ![Topics](https://img.shields.io/badge/topics-9-green)
+![GitHub License](https://img.shields.io/github/license/Bryce199805/technicalDoc) ![Docs](https://img.shields.io/badge/docs-130-blue) ![Topics](https://img.shields.io/badge/topics-9-green)
 
 # Technical Documentation
 
@@ -12,7 +12,7 @@
 | AI-Coding | Claude Code、Copilot API | [进入 AI-Coding](AI-Coding/README.md) |
 | Containers | Docker | [进入 Containers](Containers/README.md) |
 | Git | 基础、分支、协作、提交与排障 | [进入 Git](Git/README.md) |
-| Linux | 命令行工具、系统管理、CGroup | [进入 Linux](Linux/README.md) |
+| Linux | 命令行工具、常用系统操作、CGroup、系统测试 | [进入 Linux](Linux/README.md) |
 | Technical-Writing | Markdown、TeX Live | [进入 Technical-Writing](Technical-Writing/README.md) |
 | Network | SSH、Nginx、TLS、内网穿透、OpenWrt、文件共享、VPS | [进入 Network](Network/README.md) |
 | GPU | GPU 驱动、DKMS、CUDA | [进入 GPU](GPU/README.md) |
@@ -87,10 +87,19 @@
 
 ## [Linux](Linux/README.md)
 
+| 文档 | 内容 |
+|------|------|
+| [Cron](Linux/cron.md) | 定时运行 Python 任务 |
+| [Systemd Unit](Linux/systemd-unit.md) | Systemd 服务单元 |
+| [Shutdown](Linux/shutdown.md) | 关机命令笔记 |
+| [Root Permission](Linux/Root-Permission.md) | `su`、`sudo` 与权限 |
+| [User Group](Linux/User-Group.md) | Linux 用户组管理 |
+
 ### [CLI-Tools](Linux/CLI-Tools/README.md)
 
 | 文档 | 内容 |
 |------|------|
+| [Shell 配置](Linux/CLI-Tools/shell-configuration-guide.md) | zsh、bash 与环境变量配置 |
 | [00 安装清单](Linux/CLI-Tools/00-安装清单.md) | 工具、脚本与安装入口 |
 | [01 zsh + Oh My Zsh](Linux/CLI-Tools/01-zsh-ohmyzsh.md) | Shell 环境与插件配置 |
 | [02 eza](Linux/CLI-Tools/02-eza.md) | 文件列表工具 |
@@ -106,27 +115,24 @@
 | [LazyVim 安装器](Linux/CLI-Tools/lazyvim-installer/README.md) | 安装脚本说明 |
 | [LazyVim 练习指南](Linux/CLI-Tools/lazyvim-installer/LEARNING.md) | 新手操作练习 |
 
-### [System-Admin](Linux/System-Admin/README.md)
+### [CGroup](Linux/CGroup/README.md)
 
 | 文档 | 内容 |
 |------|------|
-| [Shell 配置](Linux/System-Admin/shell-configuration-guide.md) | zsh 与 bash 配置 |
-| [Cron](Linux/System-Admin/cron.md) | 定时运行 Python 任务 |
-| [Systemd Unit](Linux/System-Admin/systemd-unit.md) | Systemd 服务单元 |
-| [Shutdown](Linux/System-Admin/shutdown.md) | 关机命令笔记 |
-| [Root Permission](Linux/System-Admin/Root-Permission.md) | `su`、`sudo` 与权限 |
-| [User Group](Linux/System-Admin/User-Group.md) | Linux 用户组管理 |
+| [01 基础原理](Linux/CGroup/01-cgroup-principles.md) | CGroup 核心概念与版本差异 |
+| [02 Systemd Slice](Linux/CGroup/02-systemd-slice.md) | Slice 层级与实战 |
+| [03 资源控制](Linux/CGroup/03-resource-control.md) | CPU、内存与 I/O 参数 |
+| [04 观测与排障](Linux/CGroup/04-observability-troubleshooting.md) | 指标观测和故障定位 |
+| [05 生产实践](Linux/CGroup/05-production-playbook.md) | 生产环境操作手册 |
+| [06 CGroup v1 blkio](Linux/CGroup/06-cgroup-v1-blkio-manual.md) | blkio 手工限速 |
 
-#### [CGroup](Linux/System-Admin/CGroup/README.md)
+### [Testing](Linux/Testing/README.md)
 
 | 文档 | 内容 |
 |------|------|
-| [01 基础原理](Linux/System-Admin/CGroup/01-cgroup-principles.md) | CGroup 核心概念与版本差异 |
-| [02 Systemd Slice](Linux/System-Admin/CGroup/02-systemd-slice.md) | Slice 层级与实战 |
-| [03 资源控制](Linux/System-Admin/CGroup/03-resource-control.md) | CPU、内存与 I/O 参数 |
-| [04 观测与排障](Linux/System-Admin/CGroup/04-observability-troubleshooting.md) | 指标观测和故障定位 |
-| [05 生产实践](Linux/System-Admin/CGroup/05-production-playbook.md) | 生产环境操作手册 |
-| [06 CGroup v1 blkio](Linux/System-Admin/CGroup/06-cgroup-v1-blkio-manual.md) | blkio 手工限速 |
+| [系统测试总览](Linux/Testing/README.md) | 工具选择、安全边界、标准流程和结果判定 |
+| [stress-ng 参数与实战](Linux/Testing/stress-ng.md) | CPU、虚拟内存、监控、退出码和常用场景 |
+| [内存测试](Linux/Testing/memory-testing.md) | memtester、MemTest86+ 与内核 memtest 参数 |
 
 ## [Technical-Writing](Technical-Writing/README.md)
 

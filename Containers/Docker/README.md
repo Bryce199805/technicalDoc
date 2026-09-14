@@ -32,7 +32,7 @@
 
 ## 推荐学习路径
 
-按 01–08 顺序完成基础学习，通过 09 建立完整应用，再使用 10 形成排障闭环。学习网络和资源限制时，分别关联 [Network](../../Network/README.md) 与 [CGroup](../../Linux/System-Admin/CGroup/README.md)。
+按 01–08 顺序完成基础学习，通过 09 建立完整应用，再使用 10 形成排障闭环。学习网络和资源限制时，分别关联 [Network](../../Network/README.md) 与 [CGroup](../../Linux/CGroup/README.md)。
 
 ## 未来扩展
 

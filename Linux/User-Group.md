@@ -69,7 +69,7 @@ groupdel newgroup
 
 
 
-### 管理组  --gpasswd 
+### 管理组  --gpasswd
 
 ```shell
 Usage: gpasswd [option] GROUP
@@ -102,27 +102,27 @@ gpasswd -d newuser newgroup
 useradd [option] <username>
 
 选项：
-  -b, --base-dir BASE_DIR       设置基本路径作为用户的登录目录  
-  -c, --comment COMMENT         对用户的注释  
-  -d, --home-dir HOME_DIR       设置用户的登录目录  
-  -D, --defaults                改变设置  
-  -e, --expiredate EXPIRE_DATE  新账户的过期日期。设置用户的有效期  
-  -f, --inactive INACTIVE       用户过期后，让密码无效  
+  -b, --base-dir BASE_DIR       设置基本路径作为用户的登录目录
+  -c, --comment COMMENT         对用户的注释
+  -d, --home-dir HOME_DIR       设置用户的登录目录
+  -D, --defaults                改变设置
+  -e, --expiredate EXPIRE_DATE  新账户的过期日期。设置用户的有效期
+  -f, --inactive INACTIVE       用户过期后，让密码无效
   -g, --gid GROUP               使用户 “只属于某个组 ” （只能属于一个组）
-  -G, --groups GROUPS           新账户的附加组列表。使用户加入某个组（可以属于多个组） 多个组逗号隔开  
+  -G, --groups GROUPS           新账户的附加组列表。使用户加入某个组（可以属于多个组） 多个组逗号隔开
   -h, --help                    帮助
   -k, --skel SKEL_DIR           使用此目录作为骨架目录
   -K, --key KEY=VALUE           不使用 /etc/login.defs 中的默认值
-  -l, --no-log-init             不把用户加入到lastlog文件中  
-  -m, --create-home             自动创建登录目录  
-  -M, --no-create-home          不自动创建登录目录  
+  -l, --no-log-init             不把用户加入到lastlog文件中
+  -m, --create-home             自动创建登录目录
+  -M, --no-create-home          不自动创建登录目录
   -N, --no-user-group           不创建同名的组
   -o, --non-unique              允许使用重复的 UID 创建用户
-  -p, --password PASSWORD       为新用户使用加密密码  
+  -p, --password PASSWORD       为新用户使用加密密码
   -r, --system                  创建一个系统账户
   -R, --root CHROOT_DIR         chroot 到的目录
-  -s, --shell SHELL             登录时候的shell  
-  -u, --uid UID                 为新用户指定一个UID  
+  -s, --shell SHELL             登录时候的shell
+  -u, --uid UID                 为新用户指定一个UID
   -U, --user-group              创建与用户同名的组
   -Z, --selinux-user SEUSER     为 SELinux 用户映射使用指定 SEUSER
 ```
@@ -140,9 +140,9 @@ passwd newuser
 ### 修改用户属性  --usermod
 
 ```shell
-usermod -h     
+usermod -h
 Usage: usermod [options] LOGIN
- 
+
 Options:
   -b, --badnames                allow bad names
   -c, --comment COMMENT         new value of the GECOS field

@@ -1,10 +1,10 @@
 # Linux CLI Tools
 
-本目录整理 Shell、现代命令行工具、终端复用器和编辑器配置。
+本目录整理 Shell 配置、现代命令行工具、终端复用器和编辑器配置。
 
 ## 当前内容
 
-从 [终端工具安装清单](00-安装清单.md) 开始，再按以下顺序选择：
+从 [Shell 配置指南](shell-configuration-guide.md) 理解 bash、zsh 和环境变量，再通过 [终端工具安装清单](00-安装清单.md) 选择工具：
 
 1. [zsh + Oh My Zsh](01-zsh-ohmyzsh.md)
 2. [eza](02-eza.md)、[bat](03-bat.md)、[zoxide](04-zoxide.md)

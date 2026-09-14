@@ -29,7 +29,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 torchrun --nproc_per_node=4 --master_port=29501 /co
 crontab -e # 打开事件列表
 # min hour day mouth week command
 # * means any values
-40 15 27 9 * setsid nohup /root/cron.sh > /root/cron.log 2>&1 
+40 15 27 9 * setsid nohup /root/cron.sh > /root/cron.log 2>&1
 ```
 
 通过`crontab -l`查看设置好的任务
