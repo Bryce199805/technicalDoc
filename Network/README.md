@@ -13,6 +13,7 @@
 | OpenWrt | [路由器配置](OpenWrt/README.md) | 基础配置、多 WAN 和 IPv6 |
 | File Sharing | [文件共享](File-Sharing/README.md) | Samba |
 | VPS | [VPS 网络](VPS/README.md) | IPv6-only VPS 配置 |
+| Nmap | [Nmap 学习与速查](Nmap/README.md) | 授权网络发现、端口扫描、服务识别、NSE 与结果解读 |
 
 ## 推荐学习路径
 
@@ -20,7 +21,8 @@
 2. SSH 登录、文件传输和隧道。
 3. Nginx、TLS 和网络服务部署。
 4. NAT、内网穿透、OpenWrt 和多出口网络。
-5. 使用抓包、路由表和连接状态完成系统化排障。
+5. 在授权实验网中使用 Nmap 完成主机发现、端口与服务核查。
+6. 使用抓包、路由表和连接状态完成系统化排障。
 
 ## 未来扩展
 
