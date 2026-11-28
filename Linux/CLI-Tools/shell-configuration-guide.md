@@ -355,9 +355,9 @@ fi
 
 # eza - 现代化 ls
 if command -v eza &> /dev/null; then
-    alias ls='eza --icons --group-directories-first'
-    alias ll='eza -lah --icons --group-directories-first'
-    alias lt='eza --tree --level=2 --icons'
+    alias ls='eza --binary --icons --group-directories-first'
+    alias ll='eza --binary -lah --icons --group-directories-first'
+    alias lt='eza --binary --tree --level=2 --icons'
 fi
 
 # bat - 现代化 cat
@@ -925,7 +925,7 @@ alias ns='npm start'
 # ✗ 不推荐
 # alias ls='exa'
 # ✓ 推荐
-alias ls='eza --icons'  # 增强而非替换
+alias ls='eza --binary --icons'  # 增强而非替换
 ```
 
 ### 7. 函数 vs 别名

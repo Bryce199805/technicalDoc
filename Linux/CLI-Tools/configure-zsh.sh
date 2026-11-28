@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Oh My Zsh 主题、插件与 CLI 工具配置
+# Configure the Oh My Zsh theme, plugins, and CLI tools
 
 set -euo pipefail
 
@@ -66,7 +66,7 @@ configure_zshrc() {
     cp "$zshrc" "$backup"
     print_info "原配置已备份到 $backup"
 
-    # 移除旧版脚本生成的配置和本脚本的可管理配置块。
+    # Remove legacy settings and managed configuration blocks.
     sed -i \
         -e '/# >>> Powerlevel10k instant prompt >>>/,/# <<< Powerlevel10k instant prompt <<</d' \
         -e '/# >>> CLI Tools environment >>>/,/# <<< CLI Tools environment <<</d' \
@@ -88,7 +88,7 @@ fi\
     sed -i 's|^[[:space:]]*ZSH_THEME=.*|ZSH_THEME="powerlevel10k/powerlevel10k"|' "$zshrc"
     sed -i 's|^[[:space:]]*plugins=(.*|plugins=(git zsh-autosuggestions zsh-syntax-highlighting zoxide fzf)|' "$zshrc"
 
-    # PATH 和 fzf 环境必须在 Oh My Zsh 插件加载前生效。
+    # Set PATH and fzf variables before loading Oh My Zsh plugins.
     sed -i '/^[[:space:]]*source[[:space:]].*\$ZSH\/oh-my-zsh\.sh/i\
 # >>> CLI Tools environment >>>\
 export PATH="$HOME/.local/bin:$PATH"\
@@ -101,24 +101,24 @@ export FZF_DEFAULT_OPTS='"'"'--height 40% --layout=reverse --border'"'"'\
     cat >> "$zshrc" <<'EOF'
 
 # >>> CLI Tools configuration >>>
-# zoxide - 智能目录跳转
+# zoxide - smarter directory navigation
 if command -v zoxide &> /dev/null; then
     eval "$(zoxide init zsh)"
 fi
 
-# eza - 现代化 ls
+# eza - modern ls with base-1024 file sizes
 if command -v eza &> /dev/null; then
-    alias ls='eza --icons --group-directories-first'
-    alias l='eza -l --icons --group-directories-first'
-    alias ll='eza -la --icons --group-directories-first'
-    alias lt='eza -l --sort=modified --icons'
-    alias lS='eza -l --sort=size --icons'
-    alias t='eza --tree --level=2 --icons'
-    alias tt='eza --tree --level=3 --icons'
-    alias ta='eza --tree --level=3 --icons --all'
+    alias ls='eza --binary --icons --group-directories-first'
+    alias l='eza --binary -l --icons --group-directories-first'
+    alias ll='eza --binary -la --icons --group-directories-first'
+    alias lt='eza --binary -l --sort=modified --icons'
+    alias lS='eza --binary -l --sort=size --icons'
+    alias t='eza --binary --tree --level=2 --icons'
+    alias tt='eza --binary --tree --level=3 --icons'
+    alias ta='eza --binary --tree --level=3 --icons --all'
 fi
 
-# bat - 现代化 cat
+# bat - modern cat
 if command -v bat &> /dev/null; then
     alias cat='bat --paging=never'
     alias batcat='bat'
@@ -136,10 +136,10 @@ alias ...='cd ../..'
 alias h='history'
 alias ccc='clear'
 
-# Powerlevel10k 用户配置
+# Powerlevel10k user configuration
 [[ ! -f "$HOME/.p10k.zsh" ]] || source "$HOME/.p10k.zsh"
 
-# 可选的 Miniconda 安装，路径与参考配置一致。
+# Optional Miniconda installation at the reference path.
 if [ -x /opt/miniconda3/bin/conda ]; then
     __conda_setup="$(/opt/miniconda3/bin/conda shell.zsh hook 2> /dev/null)"
     if [ $? -eq 0 ]; then
