@@ -108,14 +108,14 @@ fi
 
 # eza - modern ls with base-1024 file sizes
 if command -v eza &> /dev/null; then
-    alias ls='eza --binary --icons --group-directories-first'
-    alias l='eza --binary -l --icons --group-directories-first'
-    alias ll='eza --binary -la --icons --group-directories-first'
-    alias lt='eza --binary -l --sort=modified --icons'
-    alias lS='eza --binary -l --sort=size --icons'
-    alias t='eza --binary --tree --level=2 --icons'
-    alias tt='eza --binary --tree --level=3 --icons'
-    alias ta='eza --binary --tree --level=3 --icons --all'
+    alias ls='eza --binary --group --icons --group-directories-first'
+    alias l='eza --binary --group -l --icons --group-directories-first'
+    alias ll='eza --binary --group -la --icons --group-directories-first'
+    alias lt='eza --binary --group -l --sort=modified --icons'
+    alias lS='eza --binary --group -l --sort=size --icons'
+    alias t='eza --binary --group --tree --level=2 --icons'
+    alias tt='eza --binary --group --tree --level=3 --icons'
+    alias ta='eza --binary --group --tree --level=3 --icons --all'
 fi
 
 # bat - modern cat

@@ -195,9 +195,9 @@ configure_zsh() {
 eval "$(zoxide init bash)"
 
 # eza aliases
-alias ls='eza --binary --icons=auto'
-alias ll='eza --binary -lah --icons=auto'
-alias lt='eza --binary --tree --level=2 --icons=auto'
+alias ls='eza --binary --group --icons=auto'
+alias ll='eza --binary --group -lah --icons=auto'
+alias lt='eza --binary --group --tree --level=2 --icons=auto'
 
 # bat alias
 alias cat='bat --paging=never'

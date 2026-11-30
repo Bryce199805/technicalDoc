@@ -507,12 +507,12 @@ configure_zsh() {
 
 # ========== CLI Tools Aliases ==========
 # eza aliases
-alias ls='eza --binary --icons=auto'
-alias l='eza --binary -lh --icons=auto --group-directories-first'
-alias ll='eza --binary -lah --icons=auto --group-directories-first'
-alias lt='eza --binary --tree --level=2 --icons=auto'
-alias tt='eza --binary --tree --level=3 --icons=auto'
-alias ta='eza --binary --tree --level=2 --icons=auto -a'
+alias ls='eza --binary --group --icons=auto'
+alias l='eza --binary --group -lh --icons=auto --group-directories-first'
+alias ll='eza --binary --group -lah --icons=auto --group-directories-first'
+alias lt='eza --binary --group --tree --level=2 --icons=auto'
+alias tt='eza --binary --group --tree --level=3 --icons=auto'
+alias ta='eza --binary --group --tree --level=2 --icons=auto -a'
 
 # bat aliases
 alias cat='bat --paging=never'
